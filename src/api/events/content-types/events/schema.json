@@ -27,8 +27,7 @@
     },
     "date": {
       "type": "customField",
-      "customField": "global::central-datetime",
-      "required": true
+      "customField": "global::central-datetime"
     },
     "image": {
       "type": "media",
